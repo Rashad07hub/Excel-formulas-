@@ -1,52 +1,62 @@
-# Excel Formulas for Data Analysis
+# Superstore Sales Dashboard (Excel)
 
-A practical reference of **106 Excel questions with formula answers**, written
-the way a data analyst uses Excel day to day: totals, conditional counts,
-dates, profitability, lookups, text cleaning, ranking and Top-N analysis.
+An interactive one-page Excel dashboard on the Superstore dataset, covering
+sales performance, profitability and product insights from 2015 to 2017.
+Built with PivotTables, PivotCharts, slicers and a timeline, with no code.
 
-👉 **Open [`excel-formulas.md`](excel-formulas.md) to browse all questions.**
+![Superstore Sales Dashboard](images/dashboard-overview.png)
 
-## Topics
+## Business questions
 
-| Part | Topic | Example functions |
-| --- | --- | --- |
-| 1 | Basic data analysis | `SUM`, `AVERAGE`, `MAX`, `MIN`, `COUNTA` |
-| 2 | Counting and conditional analysis | `COUNTIF`, `COUNTIFS` |
-| 3 | Conditional totals | `SUMIF`, `SUMIFS` |
-| 4 | Date analysis | `DATEDIF`, `TODAY`, `YEAR`, `MONTH`, `TEXT` |
-| 5 | Profitability analysis | margins, contribution |
-| 6 | Logical analysis | `IF`, `IFS`, `AND`, `OR` |
-| 7 | Lookup functions | `XLOOKUP`, `VLOOKUP`, `INDEX` / `MATCH` |
-| 8 | Text analysis | `TRIM`, `PROPER`, `UPPER`, `TEXTBEFORE`, `TEXTAFTER` |
-| 9 | Ranking and Top-N | `RANK.EQ`, `LARGE`, `SORT`, `TAKE` |
-| 10 | Advanced analyst questions | YTD / MTD, YoY growth, repeat customers, `LET`, `UNIQUE`, `MEDIAN` |
+- How much did we sell and how profitable were we?
+- How do sales move month by month?
+- Which categories, sub-categories and regions drive sales and profit?
+- Which products sell the most, and which lose money?
 
-## Example
+## What the dashboard shows
 
-Sales for Electronics in the North region:
+- **KPIs:** total sales, total profit, profit margin and total orders
+- **Monthly sales trend** with a trend line
+- **Profit by sub-category**, with loss-making sub-categories in red
+- **Top 10 products by sales**
+- **Sales by category** and **sales and profit by region**
+- **Interactive filters:** slicers for segment, region, category and
+  sub-category, and an order-date timeline
 
-```excel
-=SUMIFS(
-  SalesData[Sales],
-  SalesData[Category], "Electronics",
-  SalesData[Region], "North"
-)
-```
+## Key insights
 
-## How to use
+| KPI | Value |
+| --- | --- |
+| Total sales | $2,297,201.1 |
+| Total profit | $286,397.8 |
+| Profit margin | 12.0% |
+| Total orders | 5,009 |
 
-All formulas use an Excel Table named **`SalesData`** with structured
-references. The table has these columns:
+- **Technology is the top category** at $836,154 in sales, ahead of
+  Furniture ($742,000) and Office Supplies ($719,047).
+- **The West region leads** with $725,458 in sales and $108,419 in profit;
+  the Central region has the lowest profit ($39,706) despite $501,240 in
+  sales.
+- **Copiers, Phones and Accessories are the most profitable sub-categories**
+  ($55,618, $44,516 and $41,937).
+- **Tables, Bookcases and Supplies lose money**, so pricing and discounts on
+  these lines need review.
+- **Sales peak in November**, with strong months in September and December.
 
-`Order_ID`, `Order_Date`, `Delivery_Date`, `Customer_ID`, `Customer_Name`,
-`Gender`, `Age`, `Region`, `Category`, `Product_Name`, `Salesperson`,
-`Quantity`, `Sales`, `Cost`, `Profit`, `Payment_Method`, `Order_Status`,
-`Customer_Rating`
+## Tools and skills
 
-To try them: put your data in Excel, select it, press **Ctrl + T** to make a
-table, and rename the table to `SalesData` under **Table Design → Table Name**.
+Microsoft Excel · PivotTables · PivotCharts · slicers · timeline ·
+dashboard design
+
+## Excel formula reference
+
+This repository also includes
+[`excel-formulas.md`](excel-formulas.md): 106 practical Excel questions with
+formula answers (`SUMIFS`, `XLOOKUP`, date functions, ranking, YTD/MTD and
+more) that I use in analysis work like this dashboard.
 
 ## About me
 
 I'm Md Rashadul Islam, a data analyst who works with Excel, SQL, Python,
-Power BI and Looker Studio. Open to freelance data analysis projects.
+Power BI and Looker Studio. Open to freelance dashboard and data analysis
+projects on Upwork.
