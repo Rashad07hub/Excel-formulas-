@@ -1,7 +1,7 @@
 # Superstore Sales Dashboard (Excel)
 
 An interactive one-page Excel dashboard on the Superstore dataset, covering
-sales performance, profitability and product insights from 2015 to 2017.
+sales performance, profitability and product insights.
 Built with PivotTables, PivotCharts, slicers and a timeline, with no code.
 
 ![Superstore Sales Dashboard](images/dashboard-overview.png)
